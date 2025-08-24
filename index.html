@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry Rimy 💕 - My Beautiful Long Distance Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;600&family=Pacifico&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="main-title">I'm Really Sorry Rimy 💔</h1>
+            <div class="floating-hearts">
+                <div class="heart">💖</div>
+                <div class="heart">💕</div>
+                <div class="heart">💝</div>
+                <div class="heart">🌸</div>
+                <div class="heart">🌺</div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sorry Message Section -->
+            <section class="sorry-section">
+                <div class="sorry-card">
+                    <h2>Please Forgive Me 🥺</h2>
+                    <p class="sorry-text" id="sorryText">
+                        I know I messed up and I'm truly sorry. You mean everything to me, and I can't bear the thought of hurting you. Please give me another chance to make things right.
+                    </p>
+                    <button class="change-message-btn" onclick="changeSorryMessage()">
+                        💌 Read Another Apology
+                    </button>
+                </div>
+            </section>
+
+            <!-- Interactive Features Section -->
+            <section class="interactive-section">
+                <div class="feature-grid">
+                    <!-- Love Counter -->
+                    <div class="feature-card">
+                        <h3>My Love Counter 💕</h3>
+                        <div class="love-counter">
+                            <span id="loveCount">0</span> loves sent!
+                        </div>
+                        <button class="love-btn" onclick="addLove()">Send Love 💖</button>
+                    </div>
+
+                    <!-- Virtual Flowers -->
+                    <div class="feature-card">
+                        <h3>Virtual Flowers 🌹</h3>
+                        <div class="flower-garden" id="flowerGarden"></div>
+                        <button class="flower-btn" onclick="addFlower()">Give Flower 🌸</button>
+                    </div>
+
+                    <!-- Mood Selector -->
+                    <div class="feature-card">
+                        <h3>How Are You Feeling? 😊</h3>
+                        <div class="mood-selector">
+                            <button class="mood-btn" onclick="selectMood('happy')">😊 Happy</button>
+                            <button class="mood-btn" onclick="selectMood('sad')">😢 Sad</button>
+                            <button class="mood-btn" onclick="selectMood('angry')">😠 Angry</button>
+                            <button class="mood-btn" onclick="selectMood('love')">😍 In Love</button>
+                        </div>
+                        <div id="moodResponse" class="mood-response"></div>
+                    </div>
+
+                    <!-- Promise Generator -->
+                    <div class="feature-card">
+                        <h3>My Promises 💝</h3>
+                        <div class="promise-box" id="promiseBox">
+                            Click below to see what I promise you! 💕
+                        </div>
+                        <button class="promise-btn" onclick="generatePromise()">Make a Promise 🤞</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dancing Hearts Section -->
+            <section class="hearts-section">
+                <h3>Click the Hearts to Show Love! 💖</h3>
+                <div class="dancing-hearts" id="dancingHearts">
+                    <div class="clickable-heart" onclick="heartClick(this)">💖</div>
+                    <div class="clickable-heart" onclick="heartClick(this)">💕</div>
+                    <div class="clickable-heart" onclick="heartClick(this)">💝</div>
+                    <div class="clickable-heart" onclick="heartClick(this)">💗</div>
+                    <div class="clickable-heart" onclick="heartClick(this)">💓</div>
+                    <div class="clickable-heart" onclick="heartClick(this)">💘</div>
+                </div>
+            </section>
+
+            <!-- Love Portal Section -->
+            <section class="love-portal-section">
+                <h3>Our Love Portal 🌟</h3>
+                <div class="portal-container">
+                    <div class="portal-card" onclick="openLovePage()">
+                        <div class="portal-icon">🌈</div>
+                        <h4>Enter Our Love Universe</h4>
+                        <p>Click to open a magical page filled with our love story!</p>
+                    </div>
+                    <div class="portal-card" onclick="openSecretPage()">
+                        <div class="portal-icon">🔐</div>
+                        <h4>Secret Love Messages</h4>
+                        <p>Unlock hidden messages and surprises just for you!</p>
+                    </div>
+                    <div class="portal-card" onclick="openDreamPage()">
+                        <div class="portal-icon">💭</div>
+                        <h4>Our Dream Future</h4>
+                        <p>Explore our beautiful future together!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Love Letters Section -->
+            <section class="love-letters-section">
+                <h3>Love Letters Just For You 💌</h3>
+                <div class="letters-container">
+                    <div class="letter-envelope" onclick="openLetter(0)">
+                        <div class="envelope">💌</div>
+                        <p>Letter #1</p>
+                    </div>
+                    <div class="letter-envelope" onclick="openLetter(1)">
+                        <div class="envelope">💕</div>
+                        <p>Letter #2</p>
+                    </div>
+                    <div class="letter-envelope" onclick="openLetter(2)">
+                        <div class="envelope">💝</div>
+                        <p>Letter #3</p>
+                    </div>
+                </div>
+                <div class="letter-content" id="letterContent">
+                    <p>Click on an envelope above to read a special love letter written just for you! 💕</p>
+                </div>
+            </section>
+
+            <!-- Virtual Jewelry Box -->
+            <section class="jewelry-section">
+                <h3>Virtual Jewelry Box 💎</h3>
+                <div class="jewelry-box">
+                    <div class="jewelry-item" onclick="selectJewelry('ring')">
+                        <div class="jewelry-icon">💍</div>
+                        <p>Diamond Ring</p>
+                    </div>
+                    <div class="jewelry-item" onclick="selectJewelry('necklace')">
+                        <div class="jewelry-icon">📿</div>
+                        <p>Pearl Necklace</p>
+                    </div>
+                    <div class="jewelry-item" onclick="selectJewelry('earrings')">
+                        <div class="jewelry-icon">💎</div>
+                        <p>Diamond Earrings</p>
+                    </div>
+                    <div class="jewelry-item" onclick="selectJewelry('bracelet')">
+                        <div class="jewelry-icon">💐</div>
+                        <p>Gold Bracelet</p>
+                    </div>
+                </div>
+                <div class="jewelry-display" id="jewelryDisplay">
+                    <p>Choose a piece of jewelry above to see your virtual gift! ✨</p>
+                </div>
+            </section>
+
+            <!-- Mini Games Section -->
+            <section class="games-section">
+                <h3>Love Games Just For Us 🎮</h3>
+                <div class="games-grid">
+                    <div class="game-card">
+                        <h4>Catch Falling Hearts 💖</h4>
+                        <div class="catch-hearts-game" id="catchHeartsGame">
+                            <div class="game-score">Score: <span id="heartsScore">0</span></div>
+                            <button class="game-btn" onclick="startCatchHeartsGame()">Start Game 🎯</button>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <h4>Love Quiz 💕</h4>
+                        <div class="love-quiz" id="loveQuiz">
+                            <div class="quiz-question" id="quizQuestion">Ready to test our love?</div>
+                            <button class="game-btn" onclick="startLoveQuiz()">Start Quiz 🧠</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Virtual Makeup Mirror -->
+            <section class="makeup-section">
+                <h3>Virtual Makeup Mirror 💄</h3>
+                <div class="makeup-mirror">
+                    <div class="mirror-frame">
+                        <div class="mirror-reflection">
+                            <div class="face-emoji" id="faceEmoji">😊</div>
+                            <p class="mirror-text" id="mirrorText">You look absolutely stunning, beautiful! 💖</p>
+                        </div>
+                    </div>
+                    <div class="makeup-options">
+                        <button class="makeup-btn" onclick="applyMakeup('lipstick')">💄 Lipstick</button>
+                        <button class="makeup-btn" onclick="applyMakeup('blush')">🌸 Blush</button>
+                        <button class="makeup-btn" onclick="applyMakeup('eyeshadow')">✨ Eyeshadow</button>
+                        <button class="makeup-btn" onclick="applyMakeup('mascara')">👁️ Mascara</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Love Horoscope Section -->
+            <section class="horoscope-section">
+                <h3>Our Love Horoscope 🔮</h3>
+                <div class="horoscope-card">
+                    <div class="crystal-ball">🔮</div>
+                    <div class="horoscope-text" id="horoscopeText">
+                        The stars are aligning for our love story! Click below to reveal today's romantic prediction! ✨
+                    </div>
+                    <button class="horoscope-btn" onclick="generateHoroscope()">Read Our Fortune 🌟</button>
+                </div>
+            </section>
+
+            <!-- Butterfly Garden -->
+            <section class="butterfly-section">
+                <h3>Butterfly Garden of Love 🦋</h3>
+                <div class="butterfly-garden" id="butterflyGarden">
+                    <div class="butterfly" onclick="catchButterfly(this)">🦋</div>
+                    <div class="butterfly" onclick="catchButterfly(this)">🦋</div>
+                    <div class="butterfly" onclick="catchButterfly(this)">🦋</div>
+                    <div class="butterfly" onclick="catchButterfly(this)">🦋</div>
+                </div>
+                <p class="butterfly-text">Catch the butterflies to release magical love dust! ✨</p>
+                <div class="butterfly-counter">Butterflies caught: <span id="butterflyCount">0</span> 🦋</div>
+            </section>
+
+            <!-- Romantic Quotes Generator -->
+            <section class="quotes-section">
+                <h3>Love Quotes Just For You 💝</h3>
+                <div class="quote-card">
+                    <div class="quote-text" id="quoteText">
+                        "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine." - Maya Angelou
+                    </div>
+                    <button class="quote-btn" onclick="generateQuote()">Get New Quote 💕</button>
+                </div>
+            </section>
+
+            <!-- Forgiveness Meter -->
+            <section class="forgiveness-section">
+                <h3>Forgiveness Meter 📊</h3>
+                <div class="forgiveness-meter">
+                    <div class="meter-fill" id="meterFill"></div>
+                </div>
+                <p>Current forgiveness level: <span id="forgivenessLevel">0%</span></p>
+                <button class="forgive-btn" onclick="increaseForgiveness()">Forgive Me a Little 🥺</button>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with 💖 for my beautiful Rimy - my long distance love</p>
+            <div class="sparkles">✨💫⭐💫✨</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
